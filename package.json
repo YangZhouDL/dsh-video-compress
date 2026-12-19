@@ -1,0 +1,54 @@
+{
+    "name":  "dsh-video-compress",
+    "version":  "1.0.0",
+    "private":  false,
+    "description":  "In-place video compression workflow for DeepSeek Harness: propose quality tiers, re-encode with HEVC, verify every file, and produce before/after comparison images.",
+    "type":  "module",
+    "main":  "lib/index.js",
+    "exports":  {
+                    ".":  "./lib/index.js",
+                    "./package.json":  "./package.json",
+                    "./locale/*.json":  "./locale/*.json",
+                    "./icon":  "./icon.svg"
+                },
+    "icon":  "./icon.svg",
+    "files":  [
+                  "lib/index.js",
+                  "cordis.patch.yml",
+                  "assets",
+                  "locale/*.json",
+                  "docs",
+                  "icon.svg",
+                  "README.md",
+                  "LICENSE",
+                  "THIRD_PARTY_NOTICES.md",
+                  "LICENSE-GPL-3.0.txt"
+              ],
+    "dsh":  {
+                "bundle":  {
+                               "patch":  "./cordis.patch.yml"
+                           }
+            },
+    "keywords":  [
+                     "dsh",
+                     "dsh-plugin",
+                     "video",
+                     "compression",
+                     "ffmpeg",
+                     "nvenc",
+                     "hevc"
+                 ],
+    "license":  "MIT",
+    "publishConfig":  {
+                          "access":  "public"
+                      },
+    "repository":  {
+                       "type":  "git",
+                       "url":  "https://github.com/YangZhouDL/dsh-video-compress.git"
+                   },
+    "homepage":  "https://github.com/YangZhouDL/dsh-video-compress#readme",
+    "bugs":  {
+                 "url":  "https://github.com/YangZhouDL/dsh-video-compress/issues"
+             },
+    "author":  "dinglei1999"
+}

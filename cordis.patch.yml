@@ -1,0 +1,4 @@
+- insert:
+    - id: video-compress
+      name: dsh-video-compress
+      config: {}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Video compression",
+    "description": "Compress videos in place: propose quality tiers with estimates, re-encode with HEVC hardware encoding, verify every file, and produce before/after comparison images. Bundles ffmpeg so it works on another PC after install."
+  }
+}
